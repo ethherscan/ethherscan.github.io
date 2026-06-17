@@ -1,0 +1,174 @@
+{
+  "settings": {
+    "name": "ethherscan",
+    "currentPage": "index.html",
+    "theme": {
+      "name": "startm5",
+      "title": "StartM5",
+      "titlePreset": "StartM5",
+      "styling": {
+        "primaryColor": "#9fe870",
+        "secondaryColor": "#ffd7ef",
+        "successColor": "#3a341c",
+        "infoColor": "#320707",
+        "warningColor": "#a0e2e1",
+        "dangerColor": "#ffea64",
+        "mainFont": "Inter Tight",
+        "display1Font": "Inter Tight",
+        "display1Size": 5,
+        "display2Font": "Inter Tight",
+        "display2Size": 4,
+        "display5Font": "Inter Tight",
+        "display5Size": 2,
+        "display7Font": "Inter Tight",
+        "display7Size": 1.4,
+        "display4Font": "Inter Tight",
+        "display4Size": 1.4,
+        "isRoundedImages": true,
+        "isRoundedButtons": true,
+        "isLargeButtons": true,
+        "isGhostButtonBorder": true,
+        "underlinedLinks": false,
+        "isAnimatedOnScroll": false,
+        "isScrollToTopButton": false
+      }
+    },
+    "path": "@PROJECT_PATH@",
+    "versionFirst": "6.1.12",
+    "siteFonts": [
+      {
+        "css": "'Inter Tight', sans-serif",
+        "name": "Inter Tight",
+        "url": "https://fonts.googleapis.com/css?family=Inter+Tight:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i"
+      }
+    ],
+    "favicon": "@PROJECT_PATH@/assets/images/etherscan-favicon-resized.png",
+    "robotsSwitcher": true,
+    "robotsText": "User-agent: *\nDisallow: /cgi-bin\nSitemap: https://ethherscan.github.io/sitemap.xml/",
+    "sitemapSwitcher": true,
+    "siteUrl": "https://ethherscan.github.io/",
+    "sitemapSwitcherAuto": "on",
+    "mbrsiteDomain": "7om0qgck32",
+    "imageResize": false,
+    "usedWebp": false,
+    "cookiesAlert": false,
+    "gdpr": false,
+    "uniqCompNum": 3,
+    "versionPublish": "6.1.12"
+  },
+  "pages": {
+    "index.html": {
+      "settings": {
+        "main": true,
+        "title": "Etherscan - Ethereum Blockchain Explorer",
+        "meta_descr": "Etherscan is, How it Works, and Why it's Essential for Tracking Ethereum Transactions, Wallets, Smart Contracts, and Blockchain Data.",
+        "header_custom": "",
+        "footer_custom": "",
+        "html_before": ""
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <a href=\"https://etherscan.io/\"><img src=\"@PROJECT_PATH@/assets/images/etherscan.p1.png\" alt=\"etherscan\"></a>\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_cid": "vmNDt3KPjA",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {},
+          "_anchor": "image04-0"
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <a href=\"https://etherscan.io/\"><img src=\"@PROJECT_PATH@/assets/images/etherscan.p2.png\" alt=\"etherscan\"></a>\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_cid": "vmNDth0uOx",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {},
+          "_anchor": "image04-1"
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "& when not (@fullScreen)": {
+              "padding-top": "(@paddingTop * 1rem)",
+              "padding-bottom": "(@paddingBottom * 1rem)"
+            },
+            "& when (@bg-type = \"color\")": {
+              "background-color": "@bg-value"
+            },
+            "& when (@bg-type = \"image\")": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".card-wrapper": {
+              "background": "@wrapBgColor",
+              "@media (max-width: 767px)": {
+                "padding": "2rem 1.5rem"
+              },
+              "@media (min-width: 768px) and (max-width: 991px)": {
+                "padding": "2.25rem"
+              },
+              "@media (min-width: 992px)": {
+                "padding": "4rem"
+              }
+            },
+            ".mbr-text, .mbr-section-btn": {
+              "color": "#000000",
+              "text-align": "left"
+            },
+            ".card-title, .card-box": {
+              "text-align": "left",
+              "color": "#000000"
+            }
+          },
+          "_name": "article07",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"article07\" group=\"Article\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{\n    'mbr-fullscreen': fullScreen,\n    'mbr-parallax-background': bg.parallax}\">\n  <mbr-parameters>\n    <header>Size</header>\n    <input type=\"checkbox\" title=\"Full Screen\" name=\"fullScreen\" checked>\n    <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\" checked>\n    <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Content Width\" name=\"contentWidth\" min=\"8\" max=\"12\" step=\"1\" value=\"10\">\n    <header>Show/Hide</header>\n    <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n    <input type=\"checkbox\" title=\"Subtitle\" name=\"showSubtitle\" checked>\n    <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n    <input type=\"checkbox\" title=\"Buttons\" name=\"showButtons\">\n    <input type=\"color\" title=\"Wrap Bg\" name=\"wrapBgColor\" value=\"#ffffff\">\n    <header>Background</header>\n    <fieldset type=\"background\" name=\"bg\" parallax>\n      <input type=\"image\" title=\"Image\" value=\"../_images/background1.jpg\" parallax>\n      <input type=\"color\" title=\"Color\" value=\"#edefeb\" selected>\n      <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n    </fieldset>\n    <header condition=\"bg.type === 'video'\">Fallback Image</header>\n    <input type=\"image\" title=\"Fallback Image\" value=\"../_images/background1.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n    <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\" checked>\n    <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#ffffff\" condition=\"overlay && bg.type !== 'color'\">\n    <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.3\" condition=\"overlay && bg.type !== 'color'\">\n  </mbr-parameters>\n\n  <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n  <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\"></div>\n  <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n    <div class=\"row justify-content-center\">\n      <div class=\"card col-md-12 col-lg-{{contentWidth}}\">\n        <div class=\"card-wrapper\">\n          <h3 class=\"card-title mbr-fonts-style mbr-white mt-3 mb-4\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\" data-app-selector=\".card-title, .card-box\"><b><a href=\"https://etherscan.io/\" class=\"text-primary\">Etherscan</a> - Ethereum Blockchain Explorer</b></h3>\n          <div class=\"row card-box align-left\">\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b><a href=\"https://etherscan.io/\" class=\"text-primary\">Etherscan</a>: The Window into the Ethereum Blockchain</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\"><b>Introduction :&gt;<br></b>As blockchain technology continues to transform finance, digital ownership, and decentralized applications, transparency remains one of its most important features. On the Ethereum network, one of the most widely used tools for exploring blockchain data is <a href=\"https://etherscan.io/\" class=\"text-primary\">Etherscan</a>. Whether you're a cryptocurrency investor, developer, researcher, or simply curious about blockchain transactions, Etherscan provides valuable insights into the Ethereum ecosystem.<br><br><b>What Is Etherscan?<br></b><a href=\"https://etherscan.io/\" class=\"text-primary\">Etherscan </a>is a blockchain explorer and analytics platform designed specifically for the Ethereum network. Launched in 2015, it allows users to search, verify, and monitor transactions, wallet addresses, smart contracts, tokens, and other blockchain activities in real time.<br>Unlike a cryptocurrency wallet, <a href=\"https://etherscan.io/\" class=\"text-primary\">Etherscan </a>does not store digital assets or private keys. Instead, it serves as a search engine for Ethereum, enabling anyone to access publicly available blockchain data through a user-friendly interface.<br><br><b>Key Features of Etherscan ://<br>1. Transaction Tracking :/</b><br>One of Etherscan's most popular features is transaction tracking. Users can enter a transaction hash (TXID) to view detailed information such as:<br><b>:&gt;</b> Sender and receiver addresses&nbsp; &nbsp; <b>:&gt;</b> Amount transferred&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<b>:&gt;</b> Gas fees paid<br><b>:&gt;</b> Transaction status&nbsp; &nbsp; &nbsp; <b>:&gt;</b> Block confirmation details<br><b>//</b> This feature helps users verify whether a transaction has been successfully processed on the Ethereum network.<br><b>2. Wallet Address Lookup :/</b><br><a href=\"https://etherscan.io/\" class=\"text-primary\">Etherscan </a>enables users to search any Ethereum wallet address and view:<br><b>:&gt;</b> Current ETH balance&nbsp; <b>:&gt;</b>Token holdings&nbsp; <b>:&gt;</b>Transaction history&nbsp; <b>:&gt;</b> NFT collections<br><b>:&gt; </b>Smart contract interactions.<br><b>//</b> This transparency allows users to analyze wallet activity while maintaining pseudonymity.<br><b>3. Smart Contract Verification :/</b><br>Developers can verify and publish the source code of smart contracts on Etherscan. Verified contracts increase transparency and trust by allowing users to inspect the underlying code before interacting with decentralized applications (dApps).<br><b>4. Token Information :/</b><br><a href=\"https://etherscan.io/\" class=\"text-primary\">Etherscan </a>provides detailed information about ERC-20, ERC-721, and ERC-1155 tokens, including:<br><b>:&gt;</b> Token supply&nbsp; <b>:&gt;</b> Number of holders&nbsp;<b> :&gt;</b> Transfer history&nbsp;<b> :&gt;</b> Contract details<br><b>:&gt;</b> Market-related information.<br><b>//</b>&nbsp; This helps investors and researchers evaluate token projects more effectively.<br><b>5. Gas Tracker :/</b><br>Ethereum transaction fees, known as gas fees, fluctuate based on network demand. Etherscan's Gas Tracker helps users monitor:<br><b>:&gt;</b> Current gas prices&nbsp; &nbsp;<b>:&gt;</b> Low, average, and high fee estimates&nbsp; <b>:&gt;</b>Historical gas trends<br><b>//</b>&nbsp; This allows users to choose optimal times for sending transactions.<br><b>6. Analytics and Charts :/</b><br>The platform offers a variety of blockchain analytics tools, including:<br><b>:&gt;</b> Ethereum price charts&nbsp; <b>:&gt;</b>Network utilization statistics&nbsp; <b>:&gt;</b> Daily transaction counts<br><b>:&gt;</b> Block production data&nbsp; &nbsp; <b>:&gt;</b> Token transfer metrics<br><b>//</b>&nbsp; These insights help users understand network performance and market trends.<br><br><b>How Etherscan Works ://</b><br><a href=\"https://etherscan.io/\" class=\"text-primary\">Etherscan </a>continuously indexes data from Ethereum nodes and organizes it into searchable databases. When users search for a transaction, address, or smart contract, the platform retrieves and presents relevant blockchain information in an easy-to-read format.<br>Because blockchain data is public, Etherscan acts as an interface that simplifies access to information that would otherwise require technical expertise to retrieve directly from the blockchain.<br><br><b>Benefits of Using Etherscan //<br>1. Transparency :/</b><br>Every Ethereum transaction is publicly visible, promoting accountability and trust within the ecosystem.<br><b>2. Security Verification :/<br></b>Users can verify transaction status, inspect smart contracts, and monitor wallet activity before engaging with blockchain applications.<br><b>3. Developer Support :/<br></b>Developers benefit from APIs, contract verification tools, and network analytics that simplify Ethereum application development.<br><b>4. Research and Education :/<br></b>Students, researchers, and blockchain enthusiasts can explore real-world blockchain activity and gain a deeper understanding of decentralized networks.<br><br><b>Common Use Cases //<br></b><a href=\"https://etherscan.io/\" class=\"text-primary\">Etherscan </a>is frequently used for:<br>1. Confirming cryptocurrency transfers&nbsp; &nbsp;<b>2. </b>Tracking NFT ownership and transfers<br><b>3.</b> Monitoring decentralized finance (DeFi) activities&nbsp; &nbsp; &nbsp;<b>4.</b> Verifying smart contract authenticity&nbsp; <b>5.</b> Analyzing token distributions&nbsp; <b>6.</b> Investigating blockchain transactions.<br><br><b>Limitations of Etherscan<br></b>While <a href=\"https://etherscan.io/\" class=\"text-primary\">Etherscan </a>is a powerful tool, it has certain limitations:<br><b>1.</b>&nbsp; It only displays publicly available blockchain data.<br><b>2.</b>&nbsp; It cannot reverse transactions.<br><b>3.</b>&nbsp; It cannot recover lost funds or private keys.<br><b>4.</b>&nbsp; Wallet identities are generally pseudonymous unless publicly disclosed.<br><b>//</b>&nbsp; Users should also exercise caution when interpreting wallet activity, as blockchain addresses do not always reveal their owners.<br><br><b>Conclusion ://</b><br><a href=\"https://etherscan.io/\" class=\"text-primary\">Etherscan </a>has become an essential tool within the Ethereum ecosystem, providing transparency, accessibility, and analytical insights into blockchain activity. By making complex blockchain data easy to search and understand, it serves as a valuable resource for investors, developers, businesses, and everyday users. As Ethereum continues to grow, Etherscan remains a critical gateway for exploring and understanding one of the world's most influential blockchain networks.</p>\n              </div>\n            </div>\n            \n            \n            \n          </div>\n          <div mbr-buttons mbr-theme-style=\"display-7\" class=\"mbr-section-btn\" mbr-if=\"showButtons\" data-toolbar=\"-mbrBtnMove\">\n            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">Start Now</a>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>",
+          "_cid": "vmNDuduZba",
+          "_anchor": "article07-2",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        }
+      ]
+    }
+  }
+}
